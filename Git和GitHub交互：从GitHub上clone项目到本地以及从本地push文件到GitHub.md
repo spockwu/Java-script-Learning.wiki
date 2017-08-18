@@ -2,9 +2,8 @@
 
 * 第一步，在本地创建一个文件夹，有两种方法。第一种是在终端上输入 mkdir <文件夹名称> //<>表示文件名；第二种方式是直接在某个目录下新建一个文件夹，例如，mkdir test
 * 第二步，cd 进入我创建的文件夹，例如，cd test //test 就是我创建的一个文件夹
-* 第三步，clone <URL> //copy一个我想要clone的项目地址；回车一下，就可以看到clone的信息。例如，clone https://github.com/xugy0926/getting-started-with-javascript.git
-clone成功后，就会在文件夹里显示出我克隆的项目 getting-started-with-javascript。
-
+* 第三步，clone <URL> //copy一个我想要clone的项目地址；回车一下，就可以看到clone的信息。例如，clone https://github.com/spockwu/test.git
+clone成功后，就会在文件夹里显示出我克隆的项目 spockwu/test
 ****但是。。。****
 
 我们肯定会遇到要修改文件夹，那么如何保证你修改过后的内容会同步到GitHub上呢？
