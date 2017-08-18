@@ -24,6 +24,10 @@ git checkout chengjun.json
 ## 如何把本地文件push到GitHub上？
 
 1. git add -A //A 大写，约定俗成吗？
-1. git commit -m "suibian"
+//添加修改到本地仓库的缓存区域
+1. git commit -m "some pictures"
+//把缓存区域的修改提交到本地仓库
 3. git push origin master
+//将本地仓库的提交推送到到远程仓库
 
+## 在GitHub上新建一个项目（略）
