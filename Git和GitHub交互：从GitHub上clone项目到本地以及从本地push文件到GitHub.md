@@ -16,4 +16,4 @@ clone成功后，就会在文件夹里显示出我克隆的项目 getting-starte
 rm chenjun.json
 再重新拉一份新的
 git checkout chengjun.json
-然后继续你的git操作。//copy 
+然后继续你的git操作。//copy [https://github.com/xugy0926/getting-started-with-javascript/issues/150](https://github.com/xugy0926/getting-started-with-javascript/issues/150)
