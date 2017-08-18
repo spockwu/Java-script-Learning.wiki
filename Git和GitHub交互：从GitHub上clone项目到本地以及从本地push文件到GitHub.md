@@ -5,7 +5,9 @@
 * 第三步，clone <URL> //copy一个我想要clone的项目地址；回车一下，就可以看到clone的信息。例如，clone https://github.com/xugy0926/getting-started-with-javascript.git
 clone成功后，就会在文件夹里显示出我克隆的项目 getting-started-with-javascript。
 
-**但是。。。**我们肯定会遇到要修改文件夹，那么如何保证你修改过后的内容会同步到GitHub上呢？
+****但是。。。****
+
+我们肯定会遇到要修改文件夹，那么如何保证你修改过后的内容会同步到GitHub上呢？
 
 例如，我添加了6张图片到这个test文件夹，如何查看我的文件是否改动过了呢？
 1，cd test
@@ -16,4 +18,9 @@ clone成功后，就会在文件夹里显示出我克隆的项目 getting-starte
 rm chenjun.json
 再重新拉一份新的
 git checkout chengjun.json
-然后继续你的git操作。//copy [https://github.com/xugy0926/getting-started-with-javascript/issues/150](https://github.com/xugy0926/getting-started-with-javascript/issues/150)
+然后继续你的git操作。
+//copy自 [https://github.com/xugy0926/getting-started-with-javascript/issues/150](https://github.com/xugy0926/getting-started-with-javascript/issues/150)
+
+## 如何把本地文件push到GitHub上？
+
+
