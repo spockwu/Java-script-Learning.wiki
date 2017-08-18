@@ -24,4 +24,7 @@ git checkout chengjun.json
 
 ## 如何把本地文件push到GitHub上？
 
+1. git add -A //A 大写，约定俗成吗？
+1. git commit -m "suibian"
+3. git push origin master
 
