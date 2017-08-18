@@ -6,3 +6,4 @@ Welcome to the Java-script-Learning wiki!
 2，没了
 ## 安装步骤
 1，去官网[https://git-scm.com/download/win](https://git-scm.com/download/win)下载适合我电脑的git版本
+2，![](C:\Users\Administrator\Desktop\git clone)
